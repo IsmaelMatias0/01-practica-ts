@@ -1,2 +1,2 @@
-let mmg: string= "ya cono";
-console.log(mmg)
+let hola: string= "ya cono";
+console.log(hola)
